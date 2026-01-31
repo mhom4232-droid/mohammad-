@@ -1,0 +1,13 @@
+{
+  "name": "مدرسة محمد ﷺ",
+  "short_name": "مدرسة محمد",
+  "description": "نظام مدرسة محمد ﷺ للقرآن الكريم - إدارة متكاملة وحفظ ذكي.",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#004953",
+  "requestFramePermissions": [
+    "microphone",
+    "camera",
+    "geolocation"
+  ]
+}
